@@ -1,0 +1,45 @@
+
+package com.calculator;
+
+public class calci {
+
+    // Addition
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    // Subtraction
+    public int subtract(int a, int b) {
+        return a - b;
+    }
+
+    // Multiplication
+    public int multiply(int a, int b) {
+        return a * b;
+    }
+
+    // Division
+    public int divide(int a, int b) {
+        if (b == 0) {
+            throw new ArithmeticException("Cannot divide by zero");
+        }
+        return a / b;
+    }
+
+    // Main method
+    public static void main(String[] args) {
+
+        calci c = new calci();
+
+        System.out.println("Simple Calculator");
+        System.out.println("-----------------");
+
+        System.out.println("Addition: " + c.add(10, 5));
+
+        System.out.println("Subtraction: " + c.subtract(10, 5));
+
+        System.out.println("Multiplication: " + c.multiply(10, 5));
+
+        System.out.println("Division: " + c.divide(10, 5));
+    }
+}
